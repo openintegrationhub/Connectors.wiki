@@ -1,5 +1,3 @@
-# Glossar
-
 ## Adapter
 Module for the syntactic connection of an external application and its data to the Open Integration Hub. This includes protocol translation, data format transformation, etc.
 
