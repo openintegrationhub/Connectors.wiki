@@ -1,5 +1,3 @@
-# Abbreviations
-
 This document lists all abbreviations used within the scope of the Open Integration Hub.
 
 ## CES
