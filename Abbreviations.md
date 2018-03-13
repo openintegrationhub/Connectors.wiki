@@ -54,5 +54,8 @@ This document lists all abbreviations used within the scope of the Open Integrat
 ## SSO
 **S**ingle-**S**ign-**O**n
 
+## TOC
+**T**able **o**f **C**ontents
+
 ## VPC
 **V**alue **P**roposition **C**anvas
