@@ -50,14 +50,17 @@ Within the Open Integration Hub, raw data is syntactically normalized/transforme
 ## Schema
 Description of the particular data structures, their composition in attributes and cardinalities etc. and the relations between the data structures.
 
+## Semantic Transformation
+Transformation of data objects between two distinct data models.
+
 ## Smart Data Framework
 The smart data framework supports data synchronization by providing multiple domain models and by capturing relations between data objects within all kinds of integration flows. Furthermore it is possible to activate an optional data storage (see Data Hub), while doing so it is also possible to store the raw data of integration flows.
 
 ## Submodel
 A data model representing a certain professional domain normally consists of numerous entities. Hence, it is necessary to split such a data model into smaller parts to enable the transfer of optimized amounts of data through an OIH. Thus, every Open Integration Hub master data model consists of one or multiple loosely coupled sub-models.
 
-## Syntactic transformation 
-Intermediate transformations between different representations of the same object, e.g., conversions between different encodings
+## Syntactic Transformation 
+Intermediate transformations between different representations of the same object, e.g., conversions between different encodings.
 
 ## Transformer
 Module for the semantical connection of an external application via its connector to the Open Integration Hub. This includes mapping of entities, e.g. many entities on one entity, one entity on many entities, etc.
