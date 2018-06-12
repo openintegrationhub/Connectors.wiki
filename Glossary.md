@@ -22,7 +22,7 @@ _Source:_ _http://whatis.techtarget.com/definition/data-integration_
 An Open Integration Hub master data model describes the data of a certain domain in a depth which is sufficient enough to map and synchronize the specific data of multiple applications in that domain. In other words, an OMDM is a generic data model in the context of a specific domain, which is designed to cover, if possible, all content-related requirements of the applications integrated with the model.
 
 ## Integration Framework
-Tbd.
+The Integration Framework provides basic services to enable authorization, validation and routing.
 
 ## Integration Process/Flow
 Within the scrope of the Open Integration Hub, an integration process or an integration flow describes the process of data propagation from one source system to n (any number of) target systems via the Open Integration Hub.
@@ -55,6 +55,9 @@ The smart data framework supports data synchronization by providing multiple dom
 
 ## Submodel
 A data model representing a certain professional domain normally consists of numerous entities. Hence, it is necessary to split such a data model into smaller parts to enable the transfer of optimized amounts of data through an OIH. Thus, every Open Integration Hub master data model consists of one or multiple loosely coupled sub-models.
+
+## Syntactic transformation 
+Intermediate transformations between different representations of the same object, e.g., conversions between different encodings
 
 ## Transformer
 Module for the semantical connection of an external application via its connector to the Open Integration Hub. This includes mapping of entities, e.g. many entities on one entity, one entity on many entities, etc.
