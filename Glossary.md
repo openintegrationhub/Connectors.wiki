@@ -19,7 +19,7 @@ The data hub is an optional part of the smart data framework. It enables data st
 _Source:_ _http://whatis.techtarget.com/definition/data-integration_
 
 ## Domain Model
-An Open Integration Hub master data model describes the data of a certain domain in a depth which is sufficient enough to map and synchronize the specific data of multiple applications in that domain. In other words, an OMDM is a generic data model in the context of a specific domain, which is designed to cover, if possible, all content-related requirements of the applications integrated with the model.
+s. Master Data Model
 
 ## Integration Framework
 The Integration Framework provides basic services to enable authorization, validation and routing.
@@ -33,6 +33,9 @@ Projection (Mapping) of one or many data structures on one ore many data structu
 ## Master Data Management
 Master data management (MDM) is a methodical approach for the administration/mangement of data and its semantical relations. Additional in the field of application suiteable physical data storage on demand.
 
+## Master Data Model
+An Open Integration Hub master data model describes the data of a certain domain in a depth which is sufficient enough to map and synchronize the specific data of multiple applications in that domain. In other words, an OMDM is a generic data model in the context of a specific domain, which is designed to cover, if possible, all content-related requirements of the applications integrated with the model.
+
 ## Microservice
 > "The microservice architectural style is an approach to developing a single application as a suite of small services, each running in its own process and communicating with lightweight mechanisms, often an HTTP resource API. These services are built around business capabilities and independently deployable by fully automated deployment machinery."
 
@@ -42,7 +45,10 @@ _Source:_ _https://martinfowler.com/articles/microservices.html_
 The OIHDataRecord defines a superset of mandatory and optional (meta) data for records processed by an OIH instance. Each of sub-model of an OMDM has to be marked as an OIHDataRecord.
 
 ## Proprietary Data Model
-An application specific data model.
+The purpose of the OIH is to synchronize data between different applications. Those application come along with their own specific - and typically propietary - data models which have to be mapped to either an OIH Master Data Model or, in case of a peer-to-peer integration, to another application's model.
+
+## Private Master Data Model
+A number of community-driven Master Data Models for popular domains come along with the OIH which can be used by anyone operating an OIH instance. As there are numerous further domains which might necessitate data integration between several applications, it is also possible to implement any other domain model as a Private Master Data Model and deploy it to an OIH instance - even on a tenant level. Implementing such Private Master Data Models is always accompanied by implementing respective connectors!
 
 ## Raw Data
 Within the Open Integration Hub, raw data is syntactically normalized/transformed data that is not semantically transformed into the open integration hub master data model structure.
@@ -56,8 +62,15 @@ Transformation of data objects between two distinct data models.
 ## Smart Data Framework
 The smart data framework supports data synchronization by providing multiple domain models and by capturing relations between data objects within all kinds of integration flows. Furthermore it is possible to activate an optional data storage (see Data Hub), while doing so it is also possible to store the raw data of integration flows.
 
+## Specialized Master Data Model
+A Specialized Master Data Model is a Master Data Model, which extends another - e.g. community-driven - Master Data Model by further attributes, objects or even OIH Data Records.
+
+Community-driven Master Data Models normally respresent the needs of a certain domain very well. But still, there are sometimes specifics in some environments, which will not find their way into the community's model, but are nevertheless necessary in these environments. To reflect this fact, the Open Integration Hub allows for such model extensions on an OIH instance or even on a tenant level.
+
 ## Submodel
 A data model representing a certain professional domain normally consists of numerous entities. Hence, it is necessary to split such a data model into smaller parts to enable the transfer of optimized amounts of data through an OIH. Thus, every Open Integration Hub master data model consists of one or multiple loosely coupled sub-models.
+
+Every sub-model has to be modeled as an __OIH Data Record__ an can be a single entity or an aggregate.
 
 ## Syntactic Transformation 
 Intermediate transformations between different representations of the same object, e.g., conversions between different encodings.
