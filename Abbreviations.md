@@ -57,5 +57,8 @@ This document lists all abbreviations used within the scope of the Open Integrat
 ## TOC
 **T**able **o**f **C**ontents
 
+## TTL
+**T**ime **T**o **L**ife
+
 ## VPC
 **V**alue **P**roposition **C**anvas
